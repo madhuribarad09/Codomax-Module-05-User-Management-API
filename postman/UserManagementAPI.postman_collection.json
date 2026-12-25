@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "User Management API",
+    "_postman_id": "8c8d48b3-0d4e-4b5a-9f31-8d58f2d9a105",
+    "description": "Basic CRUD requests for Codomax Module 05",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create User",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Aarav Sharma\",\n  \"email\": \"aarav@example.com\",\n  \"department\": \"IT\"\n}", "options": {"raw": {"language": "json"}}},
+        "url": {"raw": "http://localhost:8080/api/users", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "users"]}
+      }
+    },
+    {
+      "name": "Get All Users",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:8080/api/users", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "users"]}}
+    },
+    {
+      "name": "Get User By ID",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:8080/api/users/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "users", "1"]}}
+    },
+    {
+      "name": "Update User",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Aarav Updated\",\n  \"email\": \"aarav.updated@example.com\",\n  \"department\": \"Development\"\n}", "options": {"raw": {"language": "json"}}},
+        "url": {"raw": "http://localhost:8080/api/users/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "users", "1"]}
+      }
+    },
+    {
+      "name": "Delete User",
+      "request": {"method": "DELETE", "url": {"raw": "http://localhost:8080/api/users/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "users", "1"]}}
+    }
+  ]
+}
